@@ -25,14 +25,15 @@
   <h1>🐾 Politique de confidentialité — Gambade</h1>
   <p class="updated">Dernière mise à jour : juillet 2026</p>
   <p>
-    <span class="pill">Sans compte</span>
-    <span class="pill">Hors-ligne</span>
+    <span class="pill">Hors-ligne d'abord</span>
+    <span class="pill">Compte optionnel</span>
     <span class="pill">Zéro traceur</span>
   </p>
-  <p>Gambade est une application <strong>sans compte et hors-ligne</strong>. Le principe est simple :
-     <strong>tes données restent sur ton téléphone.</strong></p>
+  <p>Gambade fonctionne <strong>d'abord hors ligne</strong> : tes données vivent sur ton téléphone.
+     Le <strong>compte est optionnel</strong> et ne sert qu'à une chose : sauvegarder tes données en ligne,
+     pour toi, afin de les retrouver si tu changes de téléphone.</p>
 
-  <h2>Ce que l'app enregistre (localement uniquement)</h2>
+  <h2>Ce que l'app enregistre</h2>
   <ul>
     <li><strong>Position GPS pendant une balade</strong> — y compris écran éteint ou app en arrière-plan,
         uniquement pendant qu'un enregistrement est actif, pour tracer le parcours et calculer distance,
@@ -41,12 +42,28 @@
     <li><strong>Balades et débriefs</strong> — tracés, statistiques, humeurs, tags, notes, photos.</li>
     <li><strong>Préférences</strong> — prénom, objectif du jour.</li>
   </ul>
+  <p>Tout vit sur ton téléphone. <strong>Sans compte, rien n'en sort.</strong></p>
+
+  <h2>La sauvegarde en ligne (si tu crées un compte)</h2>
+  <ul>
+    <li>La connexion se fait avec <strong>Google ou Apple</strong> ; Gambade ne voit jamais de mot de passe.
+        Les données de compte reçues du fournisseur se limitent à un identifiant, ton adresse e-mail
+        (ou son relais privé Apple) et ton prénom.</li>
+    <li>Avec un compte, chiens, balades (tracés compris), photos et préférences (prénom, objectif)
+        sont copiés sur <strong>ton espace privé</strong>, hébergé en Europe (Supabase, région Paris),
+        chiffrés en transit. Personne d'autre que toi n'y a accès, et ces données ne servent à rien
+        d'autre que te les restituer.</li>
+    <li>Ne sont <strong>jamais</strong> envoyés : les points GPS bruts (seul le tracé simplifié de chaque
+        balade est sauvegardé), l'historique de notifications et les préférences propres à l'appareil.</li>
+    <li>La synchronisation est automatique dès que l'app est ouverte et connectée ; aucun traitement
+        n'est fait sur ces données côté serveur.</li>
+  </ul>
 
   <h2>Ce que l'app ne fait pas</h2>
   <ul>
-    <li>Aucune donnée n'est envoyée vers un serveur : pas de compte, pas de cloud, pas d'analytics,
-        pas de publicité, pas de traceurs tiers.</li>
-    <li>La seule connexion réseau est le chargement des fonds de carte (OpenStreetMap) pour l'affichage ;
+    <li>Pas d'analytics, pas de publicité, pas de traceurs tiers, pas de revente ni de partage de données
+        avec qui que ce soit.</li>
+    <li>La seule autre connexion réseau est le chargement des fonds de carte (OpenStreetMap) pour l'affichage ;
         ta position n'y est jamais transmise comme donnée — seules des tuiles de carte publiques sont
         téléchargées.</li>
     <li>Le partage d'images (résumé de balade, fiche chien) passe par la feuille de partage du système :
@@ -58,8 +75,16 @@
      générées sur l'appareil. Aucune notification push distante.</p>
 
   <h2>Suppression des données</h2>
-  <p>Désinstaller l'application supprime l'intégralité des données (base SQLite et photos),
-     qui n'existent nulle part ailleurs.</p>
+  <ul>
+    <li><strong>Sans compte</strong> : désinstaller l'application supprime l'intégralité des données
+        (base SQLite et photos), qui n'existent nulle part ailleurs. Tu peux aussi tout effacer depuis
+        Profil → Confidentialité.</li>
+    <li><strong>Avec un compte</strong> : « Supprimer mon compte » (Profil → Compte) supprime
+        <strong>immédiatement et définitivement</strong> le compte et toutes les données serveur.
+        Marche à suivre détaillée : <a href="supprimer-mon-compte.html">Supprimer mon compte</a>.</li>
+    <li>Tu peux aussi exporter toutes tes données à tout moment (Profil → Sauvegarde) dans un fichier
+        lisible qui t'appartient.</li>
+  </ul>
 
   <h2>Contact</h2>
   <p>Questions : <a href="mailto:coulonpierrick@gmail.com">coulonpierrick@gmail.com</a> —
