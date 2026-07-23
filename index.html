@@ -40,6 +40,8 @@
         durée et allure. L'enregistrement s'arrête quand tu termines la balade.</li>
     <li><strong>Profils de tes chiens</strong> — nom, race, âge, photos, notes de comportement.</li>
     <li><strong>Balades et débriefs</strong> — tracés, statistiques, humeurs, tags, notes, photos.</li>
+    <li><strong>Carnet de santé</strong> — vaccins, traitements et rappels de prise, pesées, allergies et
+        conditions, et les coordonnées du vétérinaire que tu saisis.</li>
     <li><strong>Préférences</strong> — prénom, objectif du jour.</li>
   </ul>
   <p>Tout vit sur ton téléphone. <strong>Sans compte, rien n'en sort.</strong></p>
@@ -49,10 +51,11 @@
     <li>La connexion se fait avec <strong>Google ou Apple</strong> ; Gambade ne voit jamais de mot de passe.
         Les données de compte reçues du fournisseur se limitent à un identifiant, ton adresse e-mail
         (ou son relais privé Apple) et ton prénom.</li>
-    <li>Avec un compte, chiens, balades (tracés compris), photos et préférences (prénom, objectif)
-        sont copiés sur <strong>ton espace privé</strong>, hébergé en Europe (Supabase, région Paris),
-        chiffrés en transit. Personne d'autre que toi n'y a accès, et ces données ne servent à rien
-        d'autre que te les restituer.</li>
+    <li>Avec un compte, chiens, balades (tracés compris), photos, carnet de santé et préférences
+        (prénom, objectif) sont copiés sur <strong>ton espace privé</strong>, hébergé en Europe
+        (Supabase, région Paris), chiffrés en transit. Personne d'autre que toi n'y a accès
+        (hors partage refuge et alertes ci-dessous), et ces données ne servent à rien d'autre que
+        te les restituer.</li>
     <li>Ne sont <strong>jamais</strong> envoyés : les points GPS bruts (seul le tracé simplifié de chaque
         balade est sauvegardé), l'historique de notifications et les préférences propres à l'appareil.</li>
     <li>La synchronisation est automatique dès que l'app est ouverte et connectée ; aucun traitement
@@ -63,8 +66,9 @@
   <ul>
     <li>Rejoindre un refuge est un <strong>choix explicite</strong> (code d'invitation). Les membres d'un
         même refuge voient alors mutuellement : leur prénom, les fiches des chiens rattachés au refuge,
-        et les balades et débriefs faits avec ces chiens (y compris ceux enregistrés avant le
-        rattachement, l'écran le précise au moment de rattacher un chien).</li>
+        leur <strong>carnet de santé</strong> (vaccins, traitements, pesées) et les balades et débriefs
+        faits avec ces chiens (y compris ceux enregistrés avant le rattachement, l'écran le précise au
+        moment de rattacher un chien).</li>
     <li>Tes chiens personnels, et toutes tes balades sans chien du refuge, restent
         <strong>strictement privés</strong>.</li>
     <li>Ces données restent entre membres : rien n'est public, rien n'est transmis à des tiers.</li>
@@ -72,16 +76,40 @@
         données du refuge de ton téléphone, mais <strong>n'efface pas ce qui a déjà été synchronisé sur
         les téléphones des autres membres</strong>, ni tes balades passées du journal des chiens du
         refuge (la mémoire du chien est l'objet même de la fonctionnalité).</li>
-    <li>À la suppression de ton compte, tes balades et débriefs sont supprimés définitivement ; seules
-        les <em>fiches</em> de chiens que tu avais rattachées au refuge sont transférées à un salarié du
-        refuge (le chien garde son identité).</li>
   </ul>
+
+  <h2>Rapports de plantage (désactivés par défaut)</h2>
+  <p>Dans Réglages → Confidentialité, tu peux activer l'envoi de rapports de plantage anonymes, pour nous
+     aider à corriger les bugs. L'app te le propose une seule fois, après ta première balade. C'est un
+     choix explicite : rien n'est envoyé tant que tu n'as pas dit oui (par la proposition ou par
+     l'interrupteur), et tu peux le couper à tout moment. Un rapport contient la trace technique du
+     plantage, le modèle d'appareil, la version du système et celle de l'app : jamais ta position, tes
+     balades, tes chiens, ni aucun contenu que tu as saisi. Ces rapports sont traités par Sentry
+     (hébergement Union européenne) et supprimés automatiquement, au plus tard après 90 jours
+     (30 jours sur le plan Sentry actuel).</p>
+
+  <h2>Le formulaire « Une idée, un bug ? »</h2>
+  <p>Quand tu nous envoies un retour depuis l'app, ton message (et, si tu coches la case, la version de
+     l'app et le modèle d'appareil) part vers notre espace privé hébergé en Europe. C'est anonyme :
+     aucun compte, aucun identifiant n'y est associé, et ça ne part que sur ton geste explicite.
+     Hors connexion, l'app prépare à la place un brouillon d'e-mail que tu envoies toi-même.</p>
+
+  <h2>L'abonnement Gambade Plus (optionnel)</h2>
+  <p>Gambade Plus est un abonnement optionnel (mensuel ou annuel, avec un essai). L'achat et le paiement
+     sont gérés entièrement par l'App Store ou Google Play : nous ne voyons jamais ta carte ni tes
+     coordonnées bancaires. Pour vérifier que ton abonnement est actif (et jusqu'à quand), l'app s'appuie
+     sur RevenueCat, un service qui ne reçoit que l'identifiant de ton compte (ou un identifiant technique
+     anonyme si tu n'as pas de compte) et l'état de ton abonnement : aucune balade, aucun chien, aucune
+     position ne lui est transmise. Tu peux résilier à tout moment dans les réglages de ta boutique ;
+     sans abonnement, l'app reste utilisable comme avant.</p>
 
   <h2>Ce que l'app ne fait pas</h2>
   <ul>
-    <li>Pas d'analytics, pas de publicité, pas de traceurs tiers, pas de revente ni de partage de données
-        avec qui que ce soit — le seul partage qui existe est celui, choisi et décrit ci-dessus, entre
-        membres d'un même refuge.</li>
+    <li>Pas d'analytics, pas de publicité, pas de traceurs tiers, pas de revente ni de partage de tes
+        données à des <strong>tiers commerciaux</strong>. Les seuls partages entre utilisateurs sont ceux
+        que tu choisis explicitement (refuge sur invitation, défis entre amis, alertes chien perdu
+        publiques — décrits ci-dessus). Les rapports de plantage n'existent que si tu les actives, et
+        RevenueCat ne reçoit que l'état de ton abonnement si tu prends Gambade Plus.</li>
     <li>La seule autre connexion réseau est le chargement des fonds de carte (OpenStreetMap) pour l'affichage ;
         ta position n'y est jamais transmise comme donnée — seules des tuiles de carte publiques sont
         téléchargées.</li>
@@ -89,9 +117,27 @@
         rien ne part sans ton geste explicite.</li>
   </ul>
 
+  <h2>Alertes chien perdu</h2>
+  <p>Si tu signales un chien perdu (ou en repères un), tu crées une <strong>alerte publique</strong>,
+     visible par les autres utilisateurs autour de la zone — c'est le but : mobiliser la communauté.
+     Elle contient un point de dernière localisation que <strong>tu choisis</strong> sur la carte
+     (volontairement approximatif, arrondi à ~5 km), une photo, une description, et un fil de messages
+     relayés entre l'auteur et les personnes qui aident. Une alerte <strong>expire automatiquement au
+     bout de 14 jours</strong> (ou dès que tu la clôtures). La modération est communautaire : trois
+     signalements masquent un contenu. Ne publie que ce que tu acceptes de rendre public.</p>
+
   <h2>Notifications</h2>
-  <p>Les rappels (« toujours en balade ? », série du jour) sont des notifications <strong>locales</strong>,
-     générées sur l'appareil. Aucune notification push distante.</p>
+  <ul>
+    <li><strong>Rappels locaux</strong> — série du jour, « toujours en balade ? », rappels de soins
+        (vaccins, traitements) : générés sur l'appareil, sans réseau.</li>
+    <li><strong>Notifications push distantes</strong> (si tu les actives) — pour la vie de la communauté :
+        défis entre amis, activité du refuge, encouragements, et les alertes chien perdu autour de toi.
+        L'acheminement passe par <strong>Firebase Cloud Messaging</strong> (Google, sous-traitant
+        technique). À l'activation, un <strong>jeton d'appareil</strong> anonyme (avec la plateforme, la
+        langue et le fuseau horaire) est enregistré sur ton espace privé pour t'adresser ces
+        notifications ; il est supprimé à la déconnexion. Chaque famille se règle séparément
+        (Réglages → Notifications), et rien ne part sans la permission système que tu accordes.</li>
+  </ul>
 
   <h2>Suppression des données</h2>
   <ul>
@@ -99,8 +145,12 @@
         (base SQLite et photos), qui n'existent nulle part ailleurs. Tu peux aussi tout effacer depuis
         Profil → Confidentialité.</li>
     <li><strong>Avec un compte</strong> : « Supprimer mon compte » (Profil → Compte) supprime
-        <strong>immédiatement et définitivement</strong> le compte et toutes les données serveur.
-        Marche à suivre détaillée : <a href="supprimer-mon-compte.html">Supprimer mon compte</a>.</li>
+        <strong>immédiatement et définitivement</strong> le compte et toutes les données serveur
+        (profils, balades, photos). Exception refuge : seules les <em>fiches</em> de chiens que tu avais
+        rattachées au refuge sont transférées à un salarié du refuge (le chien garde son identité) ; tes
+        balades et débriefs, eux, sont bien supprimés. Voir la page
+        <a href="supprimer-mon-compte.html">Supprimer mon compte</a> pour la marche à suivre, y compris
+        sans accès à l'app.</li>
     <li>Tu peux aussi exporter toutes tes données à tout moment (Profil → Sauvegarde) dans un fichier
         lisible qui t'appartient.</li>
   </ul>
