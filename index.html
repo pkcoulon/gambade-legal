@@ -120,9 +120,11 @@
   <h2>Alertes chien perdu</h2>
   <p>Si tu signales un chien perdu (ou en repères un), tu crées une <strong>alerte publique</strong>,
      visible par les autres utilisateurs autour de la zone — c'est le but : mobiliser la communauté.
-     Elle contient un point de dernière localisation que <strong>tu choisis</strong> sur la carte
-     (volontairement approximatif, arrondi à ~5 km), une photo, une description, et un fil de messages
-     relayés entre l'auteur et les personnes qui aident. Tu peux aussi <strong>confier ton numéro de
+     Elle contient un point de dernière localisation que <strong>tu choisis</strong> sur la carte —
+     c'est un lieu que tu désignes (le dernier endroit où le chien a été vu), pas ta position relevée
+     par le téléphone, et il est publié tel quel avec un cercle d'imprécision affiché autour ; à toi de
+     le placer aussi large que tu le souhaites. S'y ajoutent une photo, une description, et un fil de
+     messages relayés entre l'auteur et les personnes qui aident. Tu peux aussi <strong>confier ton numéro de
      téléphone</strong> pour qu'un voisin puisse t'appeler directement : c'est optionnel, soumis à une
      case de consentement décochable au moment de publier, visible uniquement tant que l'alerte est
      active, et <strong>effacé automatiquement de nos serveurs à toute clôture</strong> (résolution,
@@ -136,6 +138,12 @@
         (vaccins, traitements) : générés sur l'appareil, sans réseau.</li>
     <li><strong>Notifications push distantes</strong> (si tu les actives) — pour la vie de la communauté :
         défis entre amis, activité du refuge, encouragements, et les alertes chien perdu autour de toi.
+        Pour ces dernières, et <strong>seulement si tu les actives depuis le fil des alertes</strong>,
+        ton téléphone range sa position dans une <strong>case d'environ 11 km de côté</strong> et
+        n'envoie que le centre de cette case : elle dit dans quel carré de carte tu te trouves, jamais
+        où tu habites. Une seule case est conservée, écrasée à chaque mise à jour (aucun historique,
+        donc aucun trajet reconstituable), lisible par toi seul, et <strong>effacée</strong> dès que tu
+        désactives, que tu te déconnectes ou que tu supprimes ton compte.
         L'acheminement passe par <strong>Firebase Cloud Messaging</strong> (Google, sous-traitant
         technique). À l'activation, un <strong>jeton d'appareil</strong> anonyme (avec la plateforme, la
         langue et le fuseau horaire) est enregistré sur ton espace privé pour t'adresser ces
@@ -147,7 +155,7 @@
   <ul>
     <li><strong>Sans compte</strong> : désinstaller l'application supprime l'intégralité des données
         (base SQLite et photos), qui n'existent nulle part ailleurs. Tu peux aussi tout effacer depuis
-        Profil → Confidentialité.</li>
+        Profil → Réglages → Confidentialité.</li>
     <li><strong>Avec un compte</strong> : « Supprimer mon compte » (Profil → Compte) supprime
         <strong>immédiatement et définitivement</strong> le compte et toutes les données serveur
         (profils, balades, photos). Exception refuge : seules les <em>fiches</em> de chiens que tu avais
@@ -155,7 +163,7 @@
         balades et débriefs, eux, sont bien supprimés. Voir la page
         <a href="supprimer-mon-compte.html">Supprimer mon compte</a> pour la marche à suivre, y compris
         sans accès à l'app.</li>
-    <li>Tu peux aussi exporter toutes tes données à tout moment (Profil → Sauvegarde) dans un fichier
+    <li>Tu peux aussi exporter toutes tes données à tout moment (Profil → Compte → Sauvegarde locale) dans un fichier
         lisible qui t'appartient.</li>
   </ul>
 
