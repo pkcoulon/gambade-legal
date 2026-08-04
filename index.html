@@ -23,11 +23,11 @@
 <body>
 <main>
   <h1>🐾 Politique de confidentialité — Gambade</h1>
-  <p class="updated">Dernière mise à jour : juillet 2026</p>
+  <p class="updated">Dernière mise à jour : août 2026</p>
   <p>
     <span class="pill">Hors-ligne d'abord</span>
     <span class="pill">Compte optionnel</span>
-    <span class="pill">Zéro traceur</span>
+    <span class="pill">Zéro publicité</span>
   </p>
   <p>Gambade fonctionne <strong>d'abord hors ligne</strong> : tes données vivent sur ton téléphone.
      Le <strong>compte est optionnel</strong> et ne sert qu'à une chose : sauvegarder tes données en ligne,
@@ -88,6 +88,18 @@
      (hébergement Union européenne) et supprimés automatiquement, au plus tard après 90 jours
      (30 jours sur le plan Sentry actuel).</p>
 
+  <h2>Les statistiques d'usage anonymes (optionnelles)</h2>
+  <p>Toujours dans Réglages → Confidentialité, tu peux activer les statistiques anonymes. Elles nous disent
+     quels écrans sont ouverts et quelles fonctions servent vraiment, pour améliorer l'app plutôt que de
+     deviner. C'est OFF par défaut : rien n'est mesuré tant que tu n'as pas activé l'interrupteur, et couper
+     efface ce qui n'est pas encore parti.</p>
+  <p>Ce qui est envoyé : un nom d'écran ou d'action (« fiche du chien », « balade démarrée »), la version de
+     l'app, le type d'appareil, et un identifiant tiré au hasard à l'installation. Cet identifiant n'est relié
+     à aucun compte ni à aucun identifiant publicitaire, et il disparaît avec l'app. Ce qui n'est
+     <strong>jamais</strong> envoyé : ta position, tes tracés, le nom de tes chiens, tes notes, tes photos,
+     ton adresse e-mail. Ces statistiques sont traitées par <strong>PostHog</strong> (hébergement Union
+     européenne).</p>
+
   <h2>Le formulaire « Une idée, un bug ? »</h2>
   <p>Quand tu nous envoies un retour depuis l'app, ton message (et, si tu coches la case, la version de
      l'app et le modèle d'appareil) part vers notre espace privé hébergé en Europe. C'est anonyme :
@@ -103,16 +115,59 @@
      position ne lui est transmise. Tu peux résilier à tout moment dans les réglages de ta boutique ;
      sans abonnement, l'app reste utilisable comme avant.</p>
 
+  <h2>L'assistant (inclus dans Gambade Plus, sur consentement)</h2>
+  <p>L'assistant est un chat qui répond en lisant ce que l'app sait déjà de ton chien. Il demande un compte,
+     et il ne s'active qu'après un écran de consentement qui liste ce qui sort de ton téléphone ; tant que tu
+     n'as pas dit oui, rien ne part.</p>
+  <p>Quand tu poses une question, sortent de ton téléphone :</p>
+  <ul>
+    <li>le paquet de faits que l'app calcule déjà : prénom du chien, race, âge, sexe, poids et sa tendance,
+        volumes et rythme des balades, allure, réactions récurrentes, traits de caractère, humeurs, ententes
+        entre chiens ;</li>
+    <li>les débriefs que l'assistant consulte, balade par balade : humeur, réactivité, tags, réactions,
+        digestion, conditions, et <strong>tes notes de débrief</strong> (uniquement les tiennes : sur un chien
+        de refuge, les notes des autres bénévoles ne partent jamais) ;</li>
+    <li>ta question et le fil de la conversation en cours.</li>
+  </ul>
+  <p>Le tout transite par nos serveurs (Supabase, région Paris), qui y ajoutent la clé d'accès et le
+     transmettent à <strong>Anthropic</strong>, l'entreprise du modèle Claude, qui traite ces données pour
+     notre compte, uniquement pour générer la réponse et conformément à ses engagements commerciaux (pas
+     d'entraînement de ses modèles sur ces données). <strong>Ce traitement a lieu aux États-Unis</strong> :
+     le reste de notre infrastructure est en Europe, celui-ci ne l'est pas, et nous préférons l'écrire.</p>
+  <p>L'assistante lit aussi <strong>le carnet de santé</strong> quand ta question le demande (vaccins et
+     rappels, traitements et prises récentes, notes du carnet) ainsi que <strong>la fiche du chien</strong>
+     telle que tu l'as saisie (allergies, caractère). Elle restitue ces informations et rappelle les
+     échéances ; elle ne pose aucun diagnostic et ne conseille aucun traitement.</p>
+  <p>Pour un chien <strong>suivi via un refuge</strong>, elle lit aussi ce que sa fiche partagée dit de lui :
+     son <strong>niveau de sortie</strong>, un <strong>délai mordeur</strong> en cours ou passé, et son
+     <strong>archivage</strong>. Ces informations décrivent le chien, jamais les gens : le nom de la personne
+     qui a posé un délai ou archivé la fiche ne sort pas.</p>
+  <p>Ne partent <strong>jamais</strong> : les points GPS et les tracés, les photos, ton adresse, l'identité
+     des personnes.</p>
+  <p>Rien de la conversation n'est conservé en ligne : le fil vit sur ton téléphone, où il est gardé pour que
+     tu retrouves la discussion, et tu peux l'effacer d'un geste depuis l'écran de l'assistante. La seule
+     chose que nos serveurs retiennent est un compteur, le nombre de questions posées dans le mois
+     (l'assistant est inclus dans Gambade Plus avec un quota mensuel, affiché dans l'app).</p>
+  <p>Météo : si ta question touche à la chaleur, l'app consulte la météo du moment auprès de
+     <strong>MET Norway</strong>. Ta position part alors vers ce service, arrondie à une dizaine de
+     kilomètres, directement depuis ton téléphone : nos serveurs et le modèle ne la voient jamais, seules
+     deux températures leur reviennent.</p>
+  <p>Enfin, l'assistant ne remplace pas un vétérinaire : il ne pose pas de diagnostic, et sur les urgences
+     (morsure, aliment toxique) il s'appuie sur des protocoles écrits et sourcés, pas sur du texte généré.</p>
+
   <h2>Ce que l'app ne fait pas</h2>
   <ul>
-    <li>Pas d'analytics, pas de publicité, pas de traceurs tiers, pas de revente ni de partage de tes
+    <li>Pas de publicité, pas de traceurs publicitaires, pas de revente ni de partage de tes
         données à des <strong>tiers commerciaux</strong>. Les seuls partages entre utilisateurs sont ceux
         que tu choisis explicitement (refuge sur invitation, défis entre amis, alertes chien perdu
-        publiques — décrits ci-dessus). Les rapports de plantage n'existent que si tu les actives, et
-        RevenueCat ne reçoit que l'état de ton abonnement si tu prends Gambade Plus.</li>
-    <li>La seule autre connexion réseau est le chargement des fonds de carte (OpenStreetMap) pour l'affichage ;
-        ta position n'y est jamais transmise comme donnée — seules des tuiles de carte publiques sont
-        téléchargées.</li>
+        publiques — décrits ci-dessus). Les statistiques d'usage et les rapports de plantage n'existent que
+        si tu les actives (deux interrupteurs distincts, OFF par défaut), et RevenueCat ne reçoit que l'état
+        de ton abonnement si tu prends Gambade Plus.</li>
+    <li>Les autres connexions réseau se comptent sur les doigts d'une main : le chargement des fonds de carte
+        (OpenStreetMap), où ta position n'est jamais transmise comme donnée (seules des tuiles publiques sont
+        téléchargées) ; la recherche et l'affichage d'adresse du formulaire d'alerte
+        (api-adresse.data.gouv.fr, sur ton geste, rien de stocké chez eux) ; et la météo de l'assistant
+        (MET Norway, position arrondie à une dizaine de kilomètres — voir la section assistant ci-dessus).</li>
     <li>Le partage d'images (résumé de balade, fiche chien) passe par la feuille de partage du système :
         rien ne part sans ton geste explicite.</li>
   </ul>
